@@ -1,0 +1,27 @@
+{
+  "tag": "v5.5.2",
+  "version": "5.5.2",
+  "commit": "19cb76fe1de555c8735afba2bc3811f5fcbaabd3",
+  "publishedAt": "2026-12-13T16:58:40Z",
+  "releaseUrl": "https://github.com/Zero-wyc/ZViewer/releases/tag/v5.5.2",
+  "assets": [
+    {
+      "name": "zviewer-linux-x64.tar.gz",
+      "size": 64941062,
+      "sha256": "524cac84a9aa56df68d6ac2bea877ce3f2f88e7d5a92422b1589ffaecaf30826",
+      "url": "https://api.gitcode.com/api/v5/repos/Zero-wyc/ZviewerRelease/raw/zviewer-linux-x64.tar.gz?ref=main"
+    },
+    {
+      "name": "zviewer-windows-x64.zip",
+      "size": 66271303,
+      "sha256": "e18a8d49008884b7b9b05261207c2b8fb168b65301af5725579c849d85f4a927",
+      "url": "https://api.gitcode.com/api/v5/repos/Zero-wyc/ZviewerRelease/raw/zviewer-windows-x64.zip?ref=main"
+    },
+    {
+      "name": "zviewer-windows-x64-GUI.zip",
+      "size": 64954256,
+      "sha256": "d61aed0f0279ee98bff40b7d77165dc5416658e9e2bd040f72fdda0aae008b72",
+      "url": "https://api.gitcode.com/api/v5/repos/Zero-wyc/ZviewerRelease/raw/zviewer-windows-x64-GUI.zip?ref=main"
+    }
+  ]
+}
