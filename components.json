@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-10-30T14:50:00Z",
+  "updatedAt": "2026-12-13T15:59:50Z",
   "note": "桌面端可选组件的清单。文件与本清单同在本分支根目录，客户端按 raw 直链下载，不比对摘要（靠大小上限与安装阶段的 PE/ZIP 校验）。",
   "components": [
     {
       "name": "cloudflared",
       "file": "cloudflared-windows-amd64.exe",
-      "version": "2026.10.3",
-      "size": 55329336,
-      "sha256": "76b2805253d0d6ffacb092a7acfbee99e7af6917835c0c5410e23f3ef5052da2",
+      "version": "2026.12.0",
+      "size": 55584112,
+      "sha256": "d0e5ea55d46d0d28e5b55029f5a960b08751594634eb75e43652aeeb0082bcba",
       "purpose": "Cloudflare Tunnel（一键启动隧道）"
     },
     {
